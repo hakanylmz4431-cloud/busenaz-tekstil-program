@@ -1,0 +1,1 @@
+Flask>=3.0,<4\nSQLAlchemy>=2.0,<3\npsycopg[binary]>=3.1,<4\nwaitress>=3.0,<4\n
